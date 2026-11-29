@@ -1411,9 +1411,9 @@
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 175,
+    "totalCommitContributions": 176,
     "contributionCalendar": {
-      "totalContributions": 228
+      "totalContributions": 229
     }
   },
   "recentCommits": {
@@ -1470,57 +1470,6 @@
         }
       },
       {
-        "name": "brayanalmengor04.github.io",
-        "defaultBranchRef": {
-          "target": {
-            "history": {
-              "nodes": [
-                {
-                  "oid": "179cde87dba187c9ff27a1251c1aa4ec112d18ec",
-                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
-                  "committedDate": "2026-11-15T05:03:35Z",
-                  "repository": {
-                    "name": "brayanalmengor04.github.io"
-                  }
-                },
-                {
-                  "oid": "2197d520952ca22432dc02876ffc4b6748db1777",
-                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
-                  "committedDate": "2026-11-08T04:44:38Z",
-                  "repository": {
-                    "name": "brayanalmengor04.github.io"
-                  }
-                },
-                {
-                  "oid": "5ee42494236d0b32bfec6d3df2e4f14f3822f24c",
-                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
-                  "committedDate": "2026-11-01T04:41:07Z",
-                  "repository": {
-                    "name": "brayanalmengor04.github.io"
-                  }
-                },
-                {
-                  "oid": "e80c290916ac4ba25864c8b646eb1b64f09ecb3c",
-                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
-                  "committedDate": "2026-10-25T03:27:34Z",
-                  "repository": {
-                    "name": "brayanalmengor04.github.io"
-                  }
-                },
-                {
-                  "oid": "07592521e60cfbd577ecdd8727fc5c1dea984f00",
-                  "message": "fix(cv): restaurar nombre DesarrolladorSoftware y habilitar GitHub Pages\n\nRenombra el PDF descargable, actualiza enlaces a brayanalmengor04.github.io y corrige el workflow con build estático para que el action pueda desplegar.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-                  "committedDate": "2026-10-22T15:26:31Z",
-                  "repository": {
-                    "name": "brayanalmengor04.github.io"
-                  }
-                }
-              ]
-            }
-          }
-        }
-      },
-      {
         "name": "mgf-workspace",
         "defaultBranchRef": {
           "target": {
@@ -1564,6 +1513,57 @@
                   "committedDate": "2026-09-01T16:40:51Z",
                   "repository": {
                     "name": "mgf-workspace"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "brayanalmengor04.github.io",
+        "defaultBranchRef": {
+          "target": {
+            "history": {
+              "nodes": [
+                {
+                  "oid": "bc8503c5e0f90043817d1f0d3a46e4e4182e55ce",
+                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
+                  "committedDate": "2026-11-22T05:23:54Z",
+                  "repository": {
+                    "name": "brayanalmengor04.github.io"
+                  }
+                },
+                {
+                  "oid": "179cde87dba187c9ff27a1251c1aa4ec112d18ec",
+                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
+                  "committedDate": "2026-11-15T05:03:35Z",
+                  "repository": {
+                    "name": "brayanalmengor04.github.io"
+                  }
+                },
+                {
+                  "oid": "2197d520952ca22432dc02876ffc4b6748db1777",
+                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
+                  "committedDate": "2026-11-08T04:44:38Z",
+                  "repository": {
+                    "name": "brayanalmengor04.github.io"
+                  }
+                },
+                {
+                  "oid": "5ee42494236d0b32bfec6d3df2e4f14f3822f24c",
+                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
+                  "committedDate": "2026-11-01T04:41:07Z",
+                  "repository": {
+                    "name": "brayanalmengor04.github.io"
+                  }
+                },
+                {
+                  "oid": "e80c290916ac4ba25864c8b646eb1b64f09ecb3c",
+                  "message": "chore: Actualización automatizada de GitHub - Brayan Almengor",
+                  "committedDate": "2026-10-25T03:27:34Z",
+                  "repository": {
+                    "name": "brayanalmengor04.github.io"
                   }
                 }
               ]
